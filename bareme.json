@@ -1,0 +1,23 @@
+{
+  "version": "2026",
+  "publishedAt": "2026-01-15",
+  "note": "Bareme fiscal kilometrique 2026 - source BOI-BAREME-000001 (bulletin officiel des impots). Utilise Infinity via null pour la borne max.",
+  "voiture": {
+    "seuils": [5000, 20000],
+    "rows": [
+      { "max": 3, "t1": 0.529, "t2r": 0.316, "t2f": 1065, "t3": 0.370 },
+      { "max": 4, "t1": 0.606, "t2r": 0.340, "t2f": 1330, "t3": 0.407 },
+      { "max": 5, "t1": 0.636, "t2r": 0.357, "t2f": 1395, "t3": 0.427 },
+      { "max": 6, "t1": 0.665, "t2r": 0.374, "t2f": 1457, "t3": 0.447 },
+      { "max": null, "t1": 0.697, "t2r": 0.394, "t2f": 1515, "t3": 0.470 }
+    ]
+  },
+  "moto": {
+    "seuils": [3000, 6000],
+    "rows": [
+      { "max": 2, "t1": 0.395, "t2r": 0.099, "t2f": 891, "t3": 0.248 },
+      { "max": 5, "t1": 0.468, "t2r": 0.082, "t2f": 1158, "t3": 0.275 },
+      { "max": null, "t1": 0.606, "t2r": 0.079, "t2f": 1583, "t3": 0.343 }
+    ]
+  }
+}
